@@ -24,7 +24,7 @@ let bicimania = [
 let bicilight = bicimania[0];//inizializzo una variabile come base
 for(let i = 1; i < bicimania.length; i++){//scorro l'array
     if(bicimania[i].peso < bicilight.peso){//controllo se il peso della bici selezionata sia minore di quella base
-        bicileggera = bicimania[i]//se si, allora diventa la nuova bici base(in questo caso la più leggera)
+        bicilight = bicimania[i]//se si, allora diventa la nuova bici base(in questo caso la più leggera)
     }
 }
-console.log(bicileggera)
+console.log(bicilight)
